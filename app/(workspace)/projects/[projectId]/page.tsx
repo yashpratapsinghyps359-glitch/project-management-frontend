@@ -217,18 +217,6 @@ function ProjectWorkspaceContent({
             )}
 
             {/* Group Chat Button in Banner */}
-            <button
-              onClick={() => setChatOpen(!chatOpen)}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs font-editorial font-bold border transition cursor-pointer paper-shadow-sm select-none ${
-                chatOpen
-                  ? "bg-[#C86446] text-white border-[#B34F34]"
-                  : "bg-[#FFFFFF] hover:bg-[#F8F4EC] text-[#4A3D2D] border-[#DDD3C4]"
-              }`}
-              title="Open Project Group Chat"
-            >
-              <MessageSquare className={`w-3.5 h-3.5 ${chatOpen ? "text-white" : "text-[#C86446]"}`} />
-              <span>Group Chat</span>
-            </button>
           </div>
         </div>
 
@@ -365,13 +353,6 @@ function ProjectWorkspaceContent({
         onMemberAdded={loadData}
       />
 
-      {/* Real-time Project Group Chat Drawer */}
-      <ChatDrawer
-        projectId={projectId}
-        projectName={project.name}
-        isOpen={chatOpen}
-        onClose={() => setChatOpen(false)}
-      />
     </div>
   );
 }
