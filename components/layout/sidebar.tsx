@@ -147,18 +147,7 @@ export function Sidebar({ onOpenCreateProject }: SidebarProps) {
                 <FolderKanban className="w-4 h-4 shrink-0 text-[#8C5E3A]" />
                 <span>All Projects</span>
               </Link>
-              <Link
-                href="/agent"
-                onClick={() => setMobileMenuOpen(false)}
-                className={`flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-xs font-semibold transition ${
-                  pathname === "/agent"
-                    ? "bg-[#FFFFFF] text-[#1E2229] border border-[#D5C6AF] paper-shadow font-editorial text-[13px]"
-                    : "text-[#5C4F3F] hover:text-[#1E2229] hover:bg-[#EAE0D0]"
-                }`}
-              >
-                <Sparkles className="w-4 h-4 shrink-0 text-[#C86446]" />
-                <span>Camp Agent</span>
-              </Link>
+              
             </div>
 
             {/* Active Projects List */}

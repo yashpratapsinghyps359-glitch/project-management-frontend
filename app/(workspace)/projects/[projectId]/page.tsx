@@ -169,18 +169,7 @@ function ProjectWorkspaceContent({
               }}
               size="sm"
             />
-            <button
-              onClick={() => setChatOpen(!chatOpen)}
-              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-editorial font-bold border transition cursor-pointer select-none ${
-                chatOpen
-                  ? "bg-[#C86446] text-white border-[#B34F34] shadow-xs"
-                  : "bg-white hover:bg-[#F8F4EC] text-[#4A3D2D] border-[#DDD3C4] paper-shadow-sm"
-              }`}
-              title="Toggle Project Group Chat"
-            >
-              <MessageSquare className={`w-3.5 h-3.5 ${chatOpen ? "text-white" : "text-[#C86446]"}`} />
-              <span className="font-editorial text-[13px]">Group Chat</span>
-            </button>
+    
 
             <button
               onClick={() => {
