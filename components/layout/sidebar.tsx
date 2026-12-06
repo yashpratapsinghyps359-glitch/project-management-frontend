@@ -163,7 +163,7 @@ export function Sidebar({ onOpenCreateProject }: SidebarProps) {
                     No projects found
                   </p>
                 ) : (
-                  recentProjects.map((p) => {=
+                  recentProjects.map((p) => {
                     const isActive = pathname.startsWith(`/projects/${p._id}`);
                     return (
                       <Link
@@ -313,7 +313,7 @@ export function Sidebar({ onOpenCreateProject }: SidebarProps) {
               {!isCollapsed && <span>Projects</span>}
             </Link>
 
-    
+           
           </div>
 
           {/* Active Projects Index Card Stack */}
