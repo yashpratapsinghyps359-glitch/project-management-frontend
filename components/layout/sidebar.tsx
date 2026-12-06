@@ -163,7 +163,7 @@ export function Sidebar({ onOpenCreateProject }: SidebarProps) {
                     No projects found
                   </p>
                 ) : (
-                  recentProjects.map((p) => {
+                  recentProjects.map((p) => {=
                     const isActive = pathname.startsWith(`/projects/${p._id}`);
                     return (
                       <Link
@@ -313,27 +313,7 @@ export function Sidebar({ onOpenCreateProject }: SidebarProps) {
               {!isCollapsed && <span>Projects</span>}
             </Link>
 
-            <Link
-              href="/agent"
-              className={`relative flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-xs font-semibold transition ${
-                pathname === "/agent"
-                  ? "bg-[#FCFAF5] text-[#1E2229] border border-[#D5C6AF] paper-shadow font-editorial text-[13px]"
-                  : "text-[#5C4F3F] hover:text-[#1E2229] hover:bg-[#E2D6C3]"
-              }`}
-              title="Camp Agent"
-            >
-              {pathname === "/agent" && !isCollapsed && (
-                <div className="absolute -top-3 right-3 z-10">
-                  <Paperclip color="copper" size="sm" rotation={10} />
-                </div>
-              )}
-              <Sparkles
-                className={`w-4 h-4 shrink-0 transition-colors ${
-                  pathname === "/agent" ? "text-[#C86446]" : "text-[#7C6C57]"
-                }`}
-              />
-              {!isCollapsed && <span>Camp Agent</span>}
-            </Link>
+    
           </div>
 
           {/* Active Projects Index Card Stack */}

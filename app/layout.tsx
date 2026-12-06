@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     "Express.js",
     "MongoDB",
   ],
-  creator: "Harsh",
+  creator: "yash",
 };
 
 
